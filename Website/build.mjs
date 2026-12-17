@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {setTimeout as delay} from 'node:timers/promises';
 import {escapeHtml, homepage, projectIndex, projectPage, sharePath} from './render.mjs';
 
-import {root, readState, folder, files, about} from './model.mjs';
+import {verificationFile, root, readState, folder, files, about} from './model.mjs';
 import {configure} from './render.mjs';
 export async function build(showDrafts=false, baseURL=process.env.PORTFOLIO_URL){
 const outputName=showDrafts?'draft-preview':'site';
@@ -74,6 +74,7 @@ async function renameBuild(from, to) {
       const route = `projects/${project.slug}/`;
       await writePage(stage, `${route}index.html`, projectPage(project, related, pageOptions(route, sharePath(project))));
     }
+    await cp(join(root,verificationFile),join(stage,verificationFile));
     if (base) {
       const routes = ['', 'projects/', ...pages.map(project => `projects/${project.slug}/`)];
       const urls = routes.map(route => `<url><loc>${escapeHtml(new URL(route, base).href)}</loc></url>`).join('\n');

@@ -71,3 +71,5 @@ export async function readState(includeDrafts=false){
   validate(data);
   return data;
 }
+
+export const verificationFile='googlead6a8a047926e996.html';
