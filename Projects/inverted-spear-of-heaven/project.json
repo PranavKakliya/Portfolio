@@ -1,0 +1,56 @@
+{
+  "title": "Inverted Spear of Heaven",
+  "summary": "I modeled a Halloween costume prop in SolidWorks using artwork from Jujutsu Kaisen as a reference.",
+  "category": "cad-studies",
+  "role": "Costume concept, CAD modeling and prototyping",
+  "tools": "SolidWorks | Finite element analysis | CAM | 3D printing",
+  "cover": "images/assembly.png",
+  "alt": "Finished SolidWorks assembly of the Inverted Spear of Heaven costume prop",
+  "caption": "Final costume prop assembly",
+  "status": "public",
+  "sections": [
+    {
+      "title": "SolidWorks drawing",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "SolidWorks drawing sheet for the costume prop",
+          "path": "images/drawing.png",
+          "caption": "Drawing preview from the SolidWorks file"
+        }
+      ]
+    },
+    {
+      "title": "Visual references",
+      "text": "I compared the silhouette of the prop in the manga and the anime before sketching my version for the costume.",
+      "pictures": [
+        {
+          "alt": "Manga reference for the costume prop",
+          "path": "images/view-1.png",
+          "caption": ""
+        },
+        {
+          "alt": "Anime color reference for the prop",
+          "path": "images/view-2.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "First sketch and design review",
+      "text": "My first sketch used centimeters. As I moved into CAD, I flagged the sharp corners and the junction between the blade and handle for a stress and bending moment study. I compared revisions of that transition, then reviewed the prop in a finite element analysis.",
+      "pictures": [
+        {
+          "alt": "Initial concept sheet from the Halloween costume project",
+          "path": "images/concept.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Prototyping the costume",
+      "text": "My project notes cover CAM simulation, resin-printed hilt and guard prototypes, and a 6061 aluminum blade concept for CNC and waterjet fabrication. The finished SolidWorks assembly at the top of the page shows the final CAD design.",
+      "pictures": []
+    }
+  ]
+}

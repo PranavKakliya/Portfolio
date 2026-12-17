@@ -1,0 +1,28 @@
+{
+  "title": "NASA IV Gen Mini System",
+  "summary": "I created a concept model for a fluid-conditioning design challenge sponsored by NASA and the Texas Space Grant Consortium.",
+  "category": "aerospace",
+  "cover": "images/cover.png",
+  "alt": "Isometric system concept with components arranged on a rectangular base",
+  "role": "CAD concept model used to communicate the proposed system",
+  "tools": "Fusion 360",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Concept model",
+      "text": "NASA and the Texas Space Grant Consortium challenged our team to bring a fluid to a target pH aboard the International Space Station. We had to account for how the fluids would mix in microgravity and how the system would stay airtight.\n\nI built this Fusion 360 model to show our sponsors the proposed component arrangement before they accepted our design. The highlighted view isolates the syringe assembly, and the rear view shows how it fits with the other components on the base.",
+      "pictures": [
+        {
+          "alt": "Fluid-conditioning model with the syringe assembly highlighted",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Rear view of the model and component placement",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

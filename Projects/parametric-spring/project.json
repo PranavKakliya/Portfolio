@@ -1,0 +1,17 @@
+{
+  "title": "Parametric Spring",
+  "summary": "A spring model with adjustable parameters and a tighter pitch near the ends.",
+  "category": "cad-studies",
+  "role": "Parametric geometry and motion practice",
+  "tools": "Fusion 360",
+  "cover": "images/view-1.png",
+  "alt": "Fusion 360 parameter table beside the variable-pitch spring model",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Modeling the end turns",
+      "text": "For the Rubik’s Cube assembly I wanted the turns of the spring to sit closer together at the ends. The standard coil I started with had a constant pitch, so I built an editable model with a gradual transition into the tighter end turns.\n\nThe parameter table let me change the geometry without starting over. I also used Fusion 360 joints, motion links and motion studies to explore the spring as part of an assembly.",
+      "pictures": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Custom USB Enclosure",
+  "summary": "I designed an ABS enclosure around an existing PCB for an injection-molding project during my Muphile Labs internship.",
+  "category": "product-manufacturing",
+  "cover": "images/usb-cover.png",
+  "alt": "Render of a gold USB stick enclosure with the connector exposed",
+  "caption": "Render of the enclosure with the USB connector in place.",
+  "role": "Enclosure design for a supplied PCB",
+  "tools": "Fusion 360 | Design for injection molding",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Designing around the PCB",
+      "text": "At Muphile Labs I worked independently on a client’s USB enclosure. The board was already designed, so the connector position and PCB outline were fixed. That reversed the order I was used to. I had to fit the housing to the electronics from the start.\n\nI modeled the two shell halves around the board in Fusion 360 and left the connector exposed. The exploded view shows the part split. I also ran an injection molding simulation on the upper housing for the proposed ABS design.",
+      "pictures": [
+        {
+          "alt": "Exploded render of a USB circuit board and the two gold shell halves",
+          "path": "images/usb-exploded.png",
+          "caption": "The separated shell halves show how the housing surrounds the board and connector."
+        },
+        {
+          "alt": "Injection molding simulation of the upper housing",
+          "path": "images/view-1.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

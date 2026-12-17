@@ -1,0 +1,120 @@
+{
+  "title": "Melody Box",
+  "summary": "I designed and fabricated a low-force tuner assembly for a hand-cranked instrument intended for users with arthritis.",
+  "category": "robotics-mechanisms",
+  "cover": "images/melody-box.png",
+  "alt": "CAD render of the wooden Melody Box with its hand crank, controls, and tuner assembly",
+  "caption": "CAD model of the hand-cranked instrument and its tuner assembly.",
+  "role": "Tuner assembly and body design, fabrication, and fit iteration",
+  "tools": "SolidWorks | Manual machining | Laser cutting | 3D printing",
+  "video": "images/assembly.mp4",
+  "video_caption": "SolidWorks recording of the Melody Box assembly",
+  "year": "2024",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Playing with less hand effort",
+      "text": "For our MEEN 210 project, we wanted older adults with arthritis to be able to make music with family. We compared concepts using a decision matrix that considered ease of use, portability, enjoyment and what we could make in the shop.\n\nThe first sketch had a guitar-shaped body and a slider-crank to strum four strings. We moved to a rectangular body and a wheel crank to simplify fabrication. Time and material limits led us to set aside the chord pressers.",
+      "pictures": [
+        {
+          "alt": "Side elevation of the crank, controls and tuner",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Fine adjustment under string tension",
+      "text": "I led the design and fabrication of the tuner assembly. A 14:1 worm gear gave the player finer control over string tension. I machined copper tuners on a manual lathe to handle the pull of the tightened strings.",
+      "pictures": [
+        {
+          "alt": "Underside of the three worm-gear tuners",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Fabricated tuner and laser-cut body joint",
+          "path": "images/view-2.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "From printed fits to birch plywood",
+      "text": "I designed the body and tuner in SolidWorks and printed successive PLA prototypes on a Creality K1. I adjusted the mating parts down to ±0.1 mm on critical fits. I paid particular attention to the tuner because the pegs needed to turn easily under string tension.\n\nI laid out the finger joints in the parametric model and laser-cut the panels from half-inch birch plywood. The finished body measured 18 × 8 × 6 inches. I used the manual lathe and mill for the custom metal parts.\n\nI changed the solid body to a hollow sound chamber with two S-shaped soundholes for resonance. I also revised the crankshaft support to keep the wheel aligned and adjusted the crank’s length and weight for comfort.",
+      "pictures": []
+    },
+    {
+      "title": "Testing the instrument",
+      "text": "The crank and tuners worked, and the mating parts fit together. One participant with arthritis told us that playing the instrument was enjoyable and gave them an activity to share with family.\n\nSound quality remained the main issue. Our review called out inconsistent wheel-to-string contact, the need for better wheel retention, and the potential for a bridge and nut to improve string support.",
+      "pictures": []
+    },
+    {
+      "title": "Team design presentation",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Team design presentation, page 1 of 12",
+          "path": "images/page-01.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 2 of 12",
+          "path": "images/page-02.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 3 of 12",
+          "path": "images/page-03.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 4 of 12",
+          "path": "images/page-04.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 5 of 12",
+          "path": "images/page-05.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 6 of 12",
+          "path": "images/page-06.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 7 of 12",
+          "path": "images/page-07.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 8 of 12",
+          "path": "images/page-08.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 9 of 12",
+          "path": "images/page-09.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 10 of 12",
+          "path": "images/page-10.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 11 of 12",
+          "path": "images/page-11.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Team design presentation, page 12 of 12",
+          "path": "images/page-12.jpg",
+          "caption": ""
+        }
+      ],
+      "report": true
+    }
+  ]
+}

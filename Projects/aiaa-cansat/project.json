@@ -1,0 +1,119 @@
+{
+  "title": "AIAA CanSat",
+  "summary": "I led a four-person mechanical subteam and designed the camera stabilization mechanism, landing gear, and component layout.",
+  "category": "aerospace",
+  "cover": "images/view-4.png",
+  "alt": "Deployed CanSat with the rotor, landing gear and lower housing visible",
+  "caption": "The deployed rotor spans the full width of the payload.",
+  "role": "Mechanical team lead within a ten-person competition team",
+  "tools": "Fusion 360 | CAD assemblies | 3D printing",
+  "year": "2025",
+  "status": "public",
+  "sections": [
+    {
+      "title": "The descent brief",
+      "text": "Our ten-person Texas A&M team, Falling With Style, entered the 2025 CanSat Competition. The instrument package doubled as the rocket’s nose cone on ascent. We had a $1,000 budget and a mass target of 1,400 ± 10 g.\n\nAt 75% of peak altitude, the payload was to separate and deploy an auto-gyro. The target descent rate was 5 m/s. The camera had to point 45° from nadir toward true north and stay within ±10° of the specified orientation.\n\nThe ground station also needed a reading every second for altitude, temperature, battery voltage, GPS position, acceleration, rotation rate and magnetic field.",
+      "pictures": [
+        {
+          "alt": "CanSat in its closed container",
+          "path": "images/view-1.png",
+          "caption": ""
+        },
+        {
+          "alt": "Payload with the container removed",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Rotor partly deployed",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "A spinning rotor and a steady camera",
+      "text": "The spinning rotor made the camera image rotate. Our design used counter-rotating blades to balance torque, while a servo adjusted the camera heading using magnetometer readings. I placed the magnetometer away from electronics and ferrous parts to reduce interference.\n\nI led four people on the mechanical team, from early rotor research through the Fusion 360 layouts for the camera mount, landing gear and electronics. I coordinated schedules with the electrical and software teams and contributed to the bill of materials and the judges’ presentation.",
+      "pictures": [
+        {
+          "alt": "Camera mount and lens opening",
+          "path": "images/view-6.png",
+          "caption": ""
+        },
+        {
+          "alt": "Configuration comparison for the auto-gyro payload",
+          "path": "images/view-7.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Storage volume versus descent rate",
+      "text": "The first blades were too long to stow. Shortening them changed our predicted descent rate, so we reconsidered blade geometry, stiffness and mass together. We also needed clearance for the electronics and the folded landing gear.\n\nI tested materials for the blades and printed the nose cone in PLA+. Ordinary PLA lacked the strength we needed for the blades. At design review, we proposed carbon-fiber-reinforced PLA for the blades and carbon fiber for the three support rods.",
+      "pictures": [
+        {
+          "alt": "Dimensioned drawing of the nose cone",
+          "path": "images/view-5.png",
+          "caption": ""
+        },
+        {
+          "alt": "Section through the packed payload",
+          "path": "images/view-8.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Flight in Virginia",
+      "text": "Our CanSat passed the drop, thermal and vibration tests before launch in Virginia. The flight met most mission requirements, although the descent differed from our prediction. We used the judges’ feedback to revise the blade geometry and nose cone shape.\n\nOur team reported a 98th-percentile finish and a top-50 national placement.",
+      "pictures": []
+    },
+    {
+      "title": "Critical design review excerpts",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Container and stowed payload, team design review slide 12",
+          "path": "images/page-cdr-12.png",
+          "caption": ""
+        },
+        {
+          "alt": "Deployed and landing configurations, team design review slide 13",
+          "path": "images/page-cdr-13.png",
+          "caption": ""
+        },
+        {
+          "alt": "Mechanical subsystem overview, team design review slide 40",
+          "path": "images/page-cdr-40.png",
+          "caption": ""
+        },
+        {
+          "alt": "Bearing selection, team design review slide 41",
+          "path": "images/page-cdr-41.png",
+          "caption": ""
+        },
+        {
+          "alt": "Blade joint revisions, team design review slide 42",
+          "path": "images/page-cdr-42.png",
+          "caption": ""
+        },
+        {
+          "alt": "My presentation of the mechanical layout, team design review slide 43",
+          "path": "images/page-cdr-43.png",
+          "caption": ""
+        },
+        {
+          "alt": "My comparison of candidate materials, team design review slide 44",
+          "path": "images/page-cdr-44.png",
+          "caption": ""
+        },
+        {
+          "alt": "Camera orientation and stabilization, team design review slide 53",
+          "path": "images/page-cdr-53.png",
+          "caption": ""
+        }
+      ],
+      "report": true
+    }
+  ]
+}

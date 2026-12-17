@@ -1,0 +1,112 @@
+{
+  "title": "Functional Rubik’s Cube",
+  "summary": "A bottom-up parametric model of a 3×3 cube, built to practice geometry and assembly design.",
+  "category": "cad-studies",
+  "cover": "images/cover.png",
+  "alt": "Isometric CAD view of a Rubik’s Cube with red, white, and blue faces",
+  "role": "Parametric modeling and assembly",
+  "tools": "Fusion 360",
+  "hero": "images/view-16.png",
+  "hero_alt": "Section through the cube revealing the center hub, fasteners and interlocking pieces",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Modeling a moving assembly",
+      "text": "I chose a 3×3 Rubik’s Cube as a personal exercise in bottom-up modeling. In Fusion 360 I built the center, edge and corner pieces individually, then assembled them around a six-axis hub. I used solid and surface tools to work out the curved geometry hidden behind the square faces.\n\nI also studied how the individual parts could be injection molded. The separated face cap and carrier show why a single visible square can represent more than one component.",
+      "pictures": []
+    },
+    {
+      "title": "Center and face pieces",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Center hub with one layer removed",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Underside of the center face",
+          "path": "images/view-3.png",
+          "caption": ""
+        },
+        {
+          "alt": "Face cap and carrier separated",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Section through the cap and carrier",
+          "path": "images/view-5.png",
+          "caption": ""
+        },
+        {
+          "alt": "Threaded center connection",
+          "path": "images/view-6.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Edge and corner geometry",
+      "text": "The edge and corner pieces have different exterior faces, but both need room to move along the same internal track. I compared their profiles in wireframe and hidden-line views.",
+      "pictures": [
+        {
+          "alt": "Edge piece with its curved inner track",
+          "path": "images/view-7.png",
+          "caption": ""
+        },
+        {
+          "alt": "Wireframe of the edge profile",
+          "path": "images/view-8.png",
+          "caption": ""
+        },
+        {
+          "alt": "Hidden-line view of the edge piece",
+          "path": "images/view-9.png",
+          "caption": ""
+        },
+        {
+          "alt": "Corner piece with adjoining faces",
+          "path": "images/view-10.png",
+          "caption": ""
+        },
+        {
+          "alt": "Corner piece in outline",
+          "path": "images/view-11.png",
+          "caption": ""
+        },
+        {
+          "alt": "Reverse view of the corner profile",
+          "path": "images/view-12.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Hub and section views",
+      "text": "The assembled section shows how the center fasteners and springs sit inside the cube. I modeled the variable-pitch spring as a separate Fusion 360 study.",
+      "pictures": [
+        {
+          "alt": "Six-axis center hub",
+          "path": "images/view-13.png",
+          "caption": ""
+        },
+        {
+          "alt": "Section through the hub",
+          "path": "images/view-14.png",
+          "caption": ""
+        },
+        {
+          "alt": "Hub in front elevation",
+          "path": "images/view-15.png",
+          "caption": ""
+        },
+        {
+          "alt": "Section through the assembled cube",
+          "path": "images/view-16.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Deployable Vascular Sheath",
+  "summary": "A vascular access concept exploring how a working channel could change direction through one entry point.",
+  "category": "product-manufacturing",
+  "role": "Component modeling, custom quick-release pin and engineering drawings",
+  "tools": "Fusion 360",
+  "cover": "images/view-2.png",
+  "alt": "Exploded view of the vascular sheath concept",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Design brief",
+      "text": "The project began with a question about access in two directions. Could an operator work downstream toward the foot and then upstream toward the heart through the same access site? The alternatives in the brief involved a second puncture or looping a wire.\n\nI modeled a concept in which the outer sheath stays anchored while the working channel changes direction by up to 90°. The paired sections show the proposed antegrade and retrograde positions. These are design goals for a CAD concept.",
+      "pictures": [
+        {
+          "alt": "Section views of the two directional configurations",
+          "path": "images/view-1.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Mechanical design",
+      "text": "The brief called for one-handed control with tactile feedback at each position. Kink resistance and material biocompatibility were also requirements. The section drawings show how the shoulder, inner shaft and outer sheath fit together.",
+      "pictures": [
+        {
+          "alt": "Shoulder component drawing",
+          "path": "images/view-3.png",
+          "caption": ""
+        },
+        {
+          "alt": "Inner shaft detail drawing",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Outer sheath detail and section view",
+          "path": "images/view-6.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Custom quick-release pin",
+      "text": "I modeled the pin as a separate assembly. The shaft and housing drawings show the mating parts, and the cutaway shows the spring and ball inside the housing.",
+      "pictures": [
+        {
+          "alt": "Quick-release pin shaft",
+          "path": "images/view-5.png",
+          "caption": ""
+        },
+        {
+          "alt": "Pin housing in section and isometric view",
+          "path": "images/pin-case.png",
+          "caption": ""
+        },
+        {
+          "alt": "Cutaway of the spring and ball assembly",
+          "path": "images/pin-section.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

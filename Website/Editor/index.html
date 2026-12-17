@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Portfolio editor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="editor.css"><script src="editor.js" defer></script></head>
+<body>
+<header><a href="./" id="brand"><img src="icon.svg" alt="">Portfolio editor</a>
+<div class="actions"><span id="status" role="status">Local workspace</span>
+<button id="preview">Preview ↗</button><button id="save" class="primary">Save changes</button></div></header>
+<div class="layout">
+<nav aria-label="Editor">
+<div class="label">Portfolio</div>
+<button data-view="list">Projects</button>
+<button data-view="home">Homepage</button>
+<button data-view="profile">About &amp; contact</button>
+<div class="label">Publishing</div>
+<button data-view="pages">GitHub Pages</button>
+</nav>
+<main tabindex="-1"><p>Opening your projects…</p></main>
+</div>
+<div id="notice" role="alert" hidden></div>
+</body></html>

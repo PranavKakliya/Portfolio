@@ -1,0 +1,137 @@
+{
+  "title": "Prosthetic Hand",
+  "summary": "Eleven prototype iterations with TURTLE Robotics explored finger motion, spring placement and tactile pads.",
+  "category": "robotics-mechanisms",
+  "tools": "SolidWorks",
+  "cover": "images/prototype.jpg",
+  "alt": "TURTLE Robotics prosthetic hand model with four articulated fingers and a transparent housing",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Choosing the hinge",
+      "text": "At TURTLE Robotics, we wanted a parametric finger with a reliable return motion, hidden connections and a joint at the knuckle. A thumb and sensory feedback were longer-term goals.\n\nModel A was our visual reference. Model B used off-the-shelf hinges, but we were concerned about their strength, the difficulty of assembly and the space needed for external springs. Model C integrated the hinges into the finger segments. That compact arrangement became our first prototype.",
+      "pictures": [
+        {
+          "alt": "Reference finger with three articulated segments",
+          "path": "images/hand-5.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Second concept with separate hinges and external springs",
+          "path": "images/hand-7.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Compact finger concept with integrated hinges",
+          "path": "images/hand-10.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "From a single finger to a mounting base",
+      "text": "We started with three segments joined by bolts. In prototype 2 we added spring grooves and passages for fishing line so a pull on the line would curl the finger. We tested the motion with external springs in prototype 3 and moved to compact torsion springs in prototype 4.",
+      "pictures": [
+        {
+          "alt": "Printed finger segments before assembly",
+          "path": "images/hand-13.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "External springs on the finger model",
+          "path": "images/hand-14.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Torsion springs within the finger joints",
+          "path": "images/hand-15.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Mounting several fingers",
+      "text": "Prototype 5 added a hinge at the bottom of the finger and a base that supported several fingers. In prototype 6 we adjusted the torsion spring holes. In prototype 7 we replaced the joint bolts with dowel pins and retaining rings.",
+      "pictures": [
+        {
+          "alt": "Finger segments and the additional base hinge",
+          "path": "images/hand-18.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Finger attached to the mounting base",
+          "path": "images/hand-19.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Adjusted spring placement",
+          "path": "images/hand-20.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Finger assembly with revised joint hardware",
+          "path": "images/hand-23.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Contact surfaces",
+      "text": "We added TPU pads in prototype 8 to change how the fingers felt on contact. In the next generation we replaced the original hinges with metal tabs.\n\nThe last two iterations focused on how to hold silicone against the fingers. We resized the recessed pads and textured their walls in prototype 10. For prototype 11 we switched to a hexagonal mesh to give the silicone more surface to grip.",
+      "pictures": [
+        {
+          "alt": "Four fingers with blue contact pads",
+          "path": "images/hand-24.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Hand model showing the finger mounting points and housing",
+          "path": "images/hand-27.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Close view of the finger joints and pad surfaces",
+          "path": "images/hand-29.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Design documentation",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Design documentation, page 1 of 6",
+          "path": "images/page-01.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Design documentation, page 2 of 6",
+          "path": "images/page-02.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Design documentation, page 3 of 6",
+          "path": "images/page-03.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Design documentation, page 4 of 6",
+          "path": "images/page-04.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Design documentation, page 5 of 6",
+          "path": "images/page-05.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Design documentation, page 6 of 6",
+          "path": "images/page-06.jpg",
+          "caption": ""
+        }
+      ],
+      "report": true
+    }
+  ]
+}

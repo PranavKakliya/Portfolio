@@ -1,0 +1,22 @@
+{
+  "title": "SEDS Micro-g",
+  "summary": "A telescoping mast concept modeled in its stowed and extended configurations.",
+  "category": "aerospace",
+  "tools": "SolidWorks",
+  "cover": "images/assembly.png",
+  "alt": "Stowed mast inside a transparent enclosure",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Two configurations",
+      "text": "I used two SolidWorks assemblies to compare the mast at either end of its travel. The transparent enclosure makes it possible to see the nested sections in storage. The extended model shows the sequence of connectors between the base and the upper sections.",
+      "pictures": [
+        {
+          "alt": "Extended mast assembly",
+          "path": "images/models-2.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 70">
+  <title>Red, white and blue Rubik’s Cube</title>
+  <defs><g id="face" stroke="#191b21" stroke-width="2.6" stroke-linejoin="round">
+    <rect width="36" height="36" rx="2"/>
+    <path d="M12 0V36M24 0V36M0 12H36M0 24H36"/>
+  </g></defs>
+  <path fill="#191b21" d="M32 1 63 17v36L32 69 1 53V17Z"/>
+  <use href="#face" fill="#fff" transform="matrix(.81 .42 -.81 .42 32 2.5)"/>
+  <use href="#face" fill="#d72721" transform="matrix(.81 .42 0 .94 2.84 17.62)"/>
+  <use href="#face" fill="#3448b4" transform="matrix(.81 -.42 0 .94 32 32.74)"/>
+</svg>

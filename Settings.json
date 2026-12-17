@@ -1,0 +1,28 @@
+{
+  "brand": "CAD Portfolio",
+  "discipline": "Mechanical engineering",
+  "lead": "I design mechanical assemblies and build prototypes, from a hand-cranked instrument to a deployable aerospace payload.",
+  "order": [
+    "skye-devices",
+    "aiaa-cansat",
+    "deployable-sheath",
+    "prosthetic-hand",
+    "melody-box",
+    "howdybot",
+    "nasa-iv-gen",
+    "keystone-library",
+    "rubiks-cube",
+    "inverted-spear-of-heaven",
+    "usb-enclosure",
+    "tesla-cybertruck",
+    "affordable-home",
+    "parametric-spring",
+    "seds-micro-g",
+    "fraternity-paddle"
+  ],
+  "featured": [
+    "skye-devices",
+    "aiaa-cansat",
+    "keystone-library"
+  ]
+}

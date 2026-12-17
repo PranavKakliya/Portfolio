@@ -1,0 +1,169 @@
+{
+  "title": "Keystone Library",
+  "summary": "I modeled the conversion of an existing building into a multistory library in Revit.",
+  "category": "architecture",
+  "cover": "images/library-model.png",
+  "alt": "Isometric Revit model of the brick Keystone Library with glazed walls and an upper roof terrace",
+  "caption": "Isometric Revit view of the library and its roof terrace.",
+  "role": "Building model, site placement, interior and exterior design, and renderings",
+  "tools": "Revit",
+  "year": "2023",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Reusing the existing structure",
+      "text": "I started with a run-down public building in Noblesville, Indiana. The brief asked me to reuse the structure, add a partial second floor and provide a modern entrance, a vestibule and an accessible elevator.\n\nI placed the Revit model on its site and reviewed the city’s drainage criteria, including runoff and stormwater storage. Inside, the plan had to accommodate the public functions of a library, from the reception desk and restrooms to the stacks and reading areas.",
+      "pictures": [
+        {
+          "alt": "Existing roof framing and walls",
+          "path": "images/view-1.png",
+          "caption": ""
+        },
+        {
+          "alt": "Entrance facade and glazing",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Daylight and circulation",
+      "text": "I experimented with the mullion profiles and materials where two curtain walls met at a right angle. I also had to fit an entrance door into the glazed panels.\n\nThe stair took the most iteration. When I edited the runs and landings, parts of the stair would disappear or a railing would cross the path. I revised the stair boundaries and walking line, then placed the railings along the completed runs.",
+      "pictures": [
+        {
+          "alt": "Stair and upper-level circulation",
+          "path": "images/view-7.png",
+          "caption": ""
+        },
+        {
+          "alt": "Library stacks and seating",
+          "path": "images/library-interior.png",
+          "caption": ""
+        },
+        {
+          "alt": "Reception desk beside the stairs",
+          "path": "images/reception.png",
+          "caption": ""
+        },
+        {
+          "alt": "Reading tables along the glazed corner",
+          "path": "images/reading.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Plans and details",
+      "text": "I used Revit’s massing and roof tools to model the upper level and its green roof. The plans show where the second floor stops, while the elevations and sections show how the new glazing and roof meet the original brick structure.",
+      "pictures": [
+        {
+          "alt": "First-floor plan",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Second-floor and green roof plan",
+          "path": "images/view-5.png",
+          "caption": ""
+        },
+        {
+          "alt": "Wall sections and construction details",
+          "path": "images/view-6.png",
+          "caption": ""
+        },
+        {
+          "alt": "South and west building elevations",
+          "path": "images/elevations.png",
+          "caption": ""
+        },
+        {
+          "alt": "Roof assembly and parapet detail",
+          "path": "images/roof-detail.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Library design presentation",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Library design presentation, page 1 of 15",
+          "path": "images/page-01.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 2 of 15",
+          "path": "images/page-02.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 3 of 15",
+          "path": "images/page-03.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 4 of 15",
+          "path": "images/page-04.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 5 of 15",
+          "path": "images/page-05.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 6 of 15",
+          "path": "images/page-06.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 7 of 15",
+          "path": "images/page-07.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 8 of 15",
+          "path": "images/page-08.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 9 of 15",
+          "path": "images/page-09.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 10 of 15",
+          "path": "images/page-10.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 11 of 15",
+          "path": "images/page-11.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 12 of 15",
+          "path": "images/page-12.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 13 of 15",
+          "path": "images/page-13.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 14 of 15",
+          "path": "images/page-14.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Library design presentation, page 15 of 15",
+          "path": "images/page-15.jpg",
+          "caption": ""
+        }
+      ],
+      "report": true
+    }
+  ]
+}

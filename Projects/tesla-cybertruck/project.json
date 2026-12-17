@@ -1,0 +1,48 @@
+{
+  "title": "Tesla Cybertruck Model",
+  "summary": "A personal vehicle-modeling study followed by a 3D-printed keychain.",
+  "category": "cad-studies",
+  "cover": "images/cover.png",
+  "alt": "Side elevation of the silver CAD model of a Tesla Cybertruck",
+  "role": "Reference-based CAD modeling and 3D printing",
+  "tools": "Fusion 360 | 3D printing",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Reference modeling",
+      "text": "I used online reference views and Cybertrucks I saw in parking lots around Austin to model the vehicle at full scale in Fusion 360. I compared the front and side profiles as I worked out how the light strip, windows and mirrors fit into the angular body.",
+      "pictures": [
+        {
+          "alt": "Front three-quarter view",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Front elevation",
+          "path": "images/view-3.png",
+          "caption": ""
+        },
+        {
+          "alt": "Front light strip detail",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Window and mirror detail",
+          "path": "images/view-5.png",
+          "caption": ""
+        },
+        {
+          "alt": "Close-up of the wheel and tire in the vehicle model",
+          "path": "images/wheel.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "From vehicle to keychain",
+      "text": "I adapted the full-size model into a smaller version to practice 3D printing keychains.",
+      "pictures": []
+    }
+  ]
+}

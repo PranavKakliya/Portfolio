@@ -1,0 +1,47 @@
+# Only the editor, site source and selected public content belong in Git.
+*
+!/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
+!/README.md
+!/Settings.json
+!/*.cmd
+!/Website/
+!/Website/*.mjs
+!/Website/start.cmd
+!/Website/Editor/
+!/Website/Editor/index.html
+!/Website/Editor/editor.css
+!/Website/Editor/editor.js
+!/Website/Assets/
+!/Website/Assets/*.js
+!/Website/Assets/*.css
+!/Website/Assets/*.txt
+!/Website/Assets/*.ttf
+!/Website/Assets/*.svg
+!/About Me/
+!/About Me/profile.json
+!/About Me/portrait.jpeg
+!/About Me/media-*.jpg
+!/About Me/media-*.webp
+!/About Me/media-*.avif
+!/About Me/media-*.png
+!/About Me/media-*.pdf
+!/Projects/
+!/Projects/*/
+!/Projects/*/project.json
+!/Projects/*/images/
+!/Projects/*/images/*.jpg
+!/Projects/*/images/*.jpeg
+!/Projects/*/images/*.png
+!/Projects/*/images/*.webp
+!/Projects/*/images/*.avif
+!/Projects/*/images/*.mp4
+!/Projects/*/images/media-*.pdf
+/.local/
+/site/
+/draft-preview/
+/.build-*/
+/Archive/
+

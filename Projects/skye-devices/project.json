@@ -1,0 +1,98 @@
+{
+  "title": "SKYE Devices",
+  "summary": "I designed the mechanical architecture and compact enclosure for a guided-breathing device, from concept to functional prototype.",
+  "category": "product-manufacturing",
+  "cover": "images/exploded-assembly.png",
+  "alt": "Exploded CAD assembly of the pink SKYE enclosure, circuit board, and battery",
+  "caption": "Exploded CAD assembly showing the enclosure and electronics package.",
+  "role": "Mechanical architecture, enclosure design, and prototype iteration",
+  "tools": "SolidWorks | CNC machining | 3D printing",
+  "source": "https://www.linkedin.com/company/skye-devices/",
+  "source_label": "SKYE Devices on LinkedIn",
+  "status": "public",
+  "sections": [
+    {
+      "title": "A device for a daily routine",
+      "text": "We designed SKYE for people who wanted a short guided breathing routine at the start or end of a busy day. Our audience included students, entrepreneurs, working professionals and creators.\n\nThe enclosure had to fit in one hand. Inside that footprint, I had to make space for the circuit board, battery, haptic motor, buttons and charging port.",
+      "pictures": [
+        {
+          "alt": "Front view of the enclosure with the corner opening and four indicators",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Assembled enclosure in rose pink",
+          "path": "images/view-4.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "From CAD to a working enclosure",
+      "text": "I worked with the electrical and industrial design teams to lay out the components in SolidWorks. The charging port and buttons had to line up with openings in the shell, and the internal hardware had to fit around the battery.\n\nI reviewed the parts with manufacturing partners for both CNC machining and 3D printing. Each prototype gave us a way to check clearances, revise tolerances and work through the order of assembly.",
+      "pictures": [
+        {
+          "alt": "Interior housing with the battery pocket",
+          "path": "images/view-7.png",
+          "caption": ""
+        },
+        {
+          "alt": "Internal wiring and charging connection",
+          "path": "images/view-8.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Circuit board seated in the prototype",
+          "path": "images/view-3.png",
+          "caption": ""
+        },
+        {
+          "alt": "Prototype with a silver faceplate",
+          "path": "images/view-5.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Handheld translucent enclosure",
+          "path": "images/view-6.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Production planning",
+      "text": "Our second phase focused on preparing for mass production. I compared the color palette and rendered finishes with physical enclosure samples.",
+      "pictures": [
+        {
+          "alt": "Four finish options with color values",
+          "path": "images/palette.png",
+          "caption": ""
+        },
+        {
+          "alt": "Four enclosure color samples",
+          "path": "images/view-9.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Blue enclosure study",
+          "path": "images/blue-enclosure.png",
+          "caption": ""
+        },
+        {
+          "alt": "Green enclosure and indicator lights",
+          "path": "images/green-enclosure.png",
+          "caption": ""
+        },
+        {
+          "alt": "Silver finish with illuminated indicators",
+          "path": "images/silver-enclosure.png",
+          "caption": ""
+        },
+        {
+          "alt": "Handheld SKYE prototype",
+          "path": "images/handheld-prototype.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

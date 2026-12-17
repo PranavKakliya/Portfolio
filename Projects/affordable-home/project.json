@@ -1,0 +1,157 @@
+{
+  "title": "Affordable Home",
+  "summary": "A residential Revit study exploring sustainability, Universal Design, and documentation.",
+  "category": "architecture",
+  "cover": "images/cover.png",
+  "alt": "Isometric Revit model of a house with a gray gabled roof",
+  "role": "Residential building and interior model",
+  "tools": "Revit",
+  "year": "2023",
+  "status": "public",
+  "sections": [
+    {
+      "title": "Designing for the client",
+      "text": "I started my first Revit project by drawing the layout of my own home and studying how people moved through it. Then I interviewed three clients and used bubble diagrams to compare room arrangements before drawing two possible plans.\n\nThe clients wanted a modern, energy-efficient home with an open kitchen, plenty of daylight and wide passages. Their wish list also included a bunk bed and a backyard or deck.",
+      "pictures": [
+        {
+          "alt": "Site plan along Maple Street",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Interior rendering of the kitchen",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Access and documentation",
+      "text": "I worked with Universal Design goals, including 36-inch main passages and doorways, 60-inch turning spaces in the bathroom and kitchen, and an accessible entrance and bath. I used Revit’s wall, floor and roof types, component libraries, schedules and sheets to document the proposal.",
+      "pictures": [
+        {
+          "alt": "Residential floor plan",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Door and window schedules alongside the plan",
+          "path": "images/view-5.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Building systems",
+      "text": "I modeled the foundation and footings and laid out the kitchen around a work triangle. I also calculated water supply pressure, the wastewater connection and stormwater runoff. The report includes those calculations alongside the elevations, sections, schedules, electrical plan and plumbing layout.",
+      "pictures": []
+    },
+    {
+      "title": "Housing design report",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Housing design report, page 1 of 20",
+          "path": "images/page-01.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 2 of 20",
+          "path": "images/page-02.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 3 of 20",
+          "path": "images/page-03.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 4 of 20",
+          "path": "images/page-04.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 5 of 20",
+          "path": "images/page-05.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 6 of 20",
+          "path": "images/page-06.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 7 of 20",
+          "path": "images/page-07.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 8 of 20",
+          "path": "images/page-08.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 9 of 20",
+          "path": "images/page-09.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 10 of 20",
+          "path": "images/page-10.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 11 of 20",
+          "path": "images/page-11.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 12 of 20",
+          "path": "images/page-12.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 13 of 20",
+          "path": "images/page-13.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 14 of 20",
+          "path": "images/page-14.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 15 of 20",
+          "path": "images/page-15.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 16 of 20",
+          "path": "images/page-16.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 17 of 20",
+          "path": "images/page-17.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 18 of 20",
+          "path": "images/page-18.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 19 of 20",
+          "path": "images/page-19.jpg",
+          "caption": ""
+        },
+        {
+          "alt": "Housing design report, page 20 of 20",
+          "path": "images/page-20.jpg",
+          "caption": ""
+        }
+      ],
+      "report": true
+    }
+  ]
+}

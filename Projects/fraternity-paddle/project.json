@@ -1,0 +1,54 @@
+{
+  "title": "Custom Fraternity Paddle",
+  "summary": "A personal fabrication project that went from sketch to CAD model to a laser-cut birchwood piece.",
+  "category": "cad-studies",
+  "cover": "images/view-5.png",
+  "alt": "Completed personalized birchwood paddle",
+  "role": "Sketch, CAD modeling, and fabrication",
+  "tools": "Fusion 360 | AutoCAD | Laser cutting",
+  "status": "public",
+  "sections": [
+    {
+      "title": "From sketch to fabricated piece",
+      "text": "I started with a pencil sketch for a personal project that meant a lot to me. I used Fusion 360 and AutoCAD to translate the artwork into a dimensioned layout, then cut three sheets of quarter-inch birchwood on the CNC laser cutter at Texas A&M’s JCAIN RPS.",
+      "pictures": []
+    },
+    {
+      "title": "Sketch and CAD layout",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Initial pencil sketch",
+          "path": "images/view-1.png",
+          "caption": ""
+        },
+        {
+          "alt": "Fusion 360 layout of the paddle",
+          "path": "images/view-2.png",
+          "caption": ""
+        },
+        {
+          "alt": "Dimensioned CAD detail",
+          "path": "images/view-3.png",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Fabrication at Texas A&M",
+      "text": "",
+      "pictures": [
+        {
+          "alt": "Laser-cut paddle before finishing",
+          "path": "images/view-4.png",
+          "caption": ""
+        },
+        {
+          "alt": "Finished paddle outdoors",
+          "path": "images/view-6.png",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
