@@ -42,7 +42,7 @@ function image(project, root, path, alt, eager = false) {
 function nav(root, active) {
   return `<a class="skip-link" href="#main">Skip to content</a>
   <header class="shell masthead">
-    <a class="brand" href="${root}index.html"><img src="${root}assets/icon.svg" alt="">${escapeHtml(settings.brand)}</a>
+    <a class="brand" href="${root}index.html"><img src="${root}assets/icon.svg" alt="">${escapeHtml(byline)}</a>
     <nav aria-label="Main">
       <a ${active ? `aria-current="${active}"` : ''} href="${root}projects/index.html">Projects</a>
       <a href="${root}index.html#about">About</a>
@@ -128,7 +128,7 @@ export function homepage(featured, specimenProject, options) {
   const markup = `<section class="shell hero">
     <div class="intro">
       <p class="kicker">${escapeHtml(settings.discipline)}</p>
-      <h1>${escapeHtml(byline)}<span>.</span></h1>
+      <h1>${escapeHtml(settings.brand)}</h1>
       <p class="lead">${lines(settings.lead)}</p>
       <a class="action" href="projects/index.html">Explore projects ${next}</a>
     </div>

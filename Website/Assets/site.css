@@ -45,7 +45,7 @@ nav a, .section-head a, .back { font-weight: 550; font-size: .965rem; padding-bl
 .kicker, .credentials h3, .foot h2 { text-transform: uppercase; letter-spacing: .09em }
 .kicker { display: flex; align-items: center; gap: .78rem }
 .kicker::before { content: ''; width: 26px; height: 2px; background: var(--accent) }
-.intro h1 { margin: .16em 0 .2em; font-size: clamp(3.5rem,7.55vw,7.5rem); letter-spacing: -.037em; font-weight: 570 }
+.intro h1 { margin: .16em 0 .2em; font-size: clamp(3.1rem,6.65vw,6.65rem); letter-spacing: -.037em; font-weight: 570 }
 .intro h1 span { color: var(--accent) }
 .lead { font-size: clamp(1.15rem,1.65vw,1.53rem); line-height: 1.45; letter-spacing: -.024em; max-width: 36ch; color: #454640; text-wrap: pretty }
 .action { margin-top: 2.05rem; display: inline-flex; gap: 1.45rem; align-items: center; padding: .35rem 0; border-bottom: 1.5px solid; font-weight: 620; font-size: 1.05rem }
@@ -176,7 +176,7 @@ body:has(dialog[open]) { overflow: hidden }
   nav { gap: .9rem }
   nav a, .section-head a { font-size: .88rem }
   .hero, .opening, .chapter, .chapter:not(:has(.plates)) .chapter-text, .about { display: block }
-  .intro h1 { font-size: clamp(3.1rem,13.6vw,5.5rem) }
+  .intro h1 { font-size: clamp(2.5rem,12vw,5.5rem) }
   .intro .lead { max-width: 45ch }
   .hero { padding-block: 2.8rem 1.3rem }
   .action { margin-top: 1rem }

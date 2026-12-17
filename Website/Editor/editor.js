@@ -184,7 +184,7 @@ function homepage(){
  const s=data.settings;
  const choices=Object.fromEntries([['','Empty slot'],...data.items.filter(p=>p.status==='public'&&p.cover).map(p=>[p.slug,p.title])]);
  return `<h1>Homepage</h1><section class="grid">
- ${field(s,'brand','Header title') }${field(s,'discipline','Discipline') }${field(s,'lead','Introduction',{rows:4,wide:true})}
+ ${field(s,'brand','Large homepage title') }${field(s,'discipline','Discipline') }${field(s,'lead','Introduction',{rows:4,wide:true})}
  </section><section><h2>Selected work</h2><p>Choose the projects that appear from left to right on the homepage.</p><div class="grid">
  ${[0,1,2].map(i=>field(s.featured,i,'Position '+(i+1),{list:choices,wide:true})).join('')}</div></section>
  <p>Keep the Rubik’s Cube project public with its cover to show the interactive viewer.</p>`;
@@ -193,7 +193,7 @@ function profile(){
  const p=data.profile;
  return `<h1>About &amp; contact</h1><section><h2>Portrait</h2>
  ${upload('Replace portrait',(file)=>p.photo=file,{src:media('@profile',p.photo)})}
- <div class="grid">${field(p,'name','Your name') }${field(p,'photoAlt','Photo description (optional)',{hint:'Leave blank to use your name'}) }
+ <div class="grid">${field(p,'name','Your name (top-left header)') }${field(p,'photoAlt','Photo description (optional)',{hint:'Leave blank to use your name'}) }
  ${field(p,'intro','Opening paragraph',{rows:3,wide:true})}${field(p,'bio','Biography',{rows:4,wide:true})}
  ${field(p,'education','Education',{rows:4}) }${field(p,'certifications','Certifications, one per line',{rows:4})}</div></section>
  <section><h2>Résumé</h2><p>Add a public PDF download beneath your biography.</p>
