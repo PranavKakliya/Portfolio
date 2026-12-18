@@ -19,6 +19,25 @@ if (controls) {
   const count = controls.querySelector('[data-project-count]');
   const empty = document.querySelector('[data-empty-state]');
   let category = 'all';
+  const library = controls.closest('.library');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  function updateFlight() {
+    const enabled = category === 'all' && !search.value.trim() && !motion.matches;
+    library.toggleAttribute('data-flight-active', enabled);
+    // Keep the model and Three.js out of reduced-motion page loads.
+    const template = document.querySelector('[data-flight-scripts]');
+    if (enabled && template) {
+      for (const source of template.content.querySelectorAll('script')) {
+        const script = document.createElement('script');
+        script.async = false;
+        script.src = source.src;
+        script.onerror = () => library.classList.add('no-flight');
+        document.head.append(script);
+      }
+      template.remove();
+    }
+  }
+  motion.addEventListener('change', updateFlight);
 
   function updateProjects() {
     const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -31,6 +50,7 @@ if (controls) {
     }
     count.textContent = `${visible} ${visible === 1 ? 'project' : 'projects'}`;
     empty.hidden = visible > 0;
+    updateFlight();
   }
 
   function selectCategory(button) {

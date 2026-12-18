@@ -317,3 +317,67 @@ body:has(dialog[open]) { overflow: hidden }
   .selected .section-head a { padding-block: .45rem }
   .hero .model-name { padding-block: .25rem }
 }
+
+/* Keep the field station on the footer baseline, clear of the last card. */
+.library {
+  position: relative;
+  --station: clamp(104px, 12vw, 182px);
+  padding-bottom: max(6rem, calc(var(--station) * .72 + 1.25rem));
+}
+.telemetry { position: absolute; bottom: 0; right: 0; width: var(--station); pointer-events: none }
+@media (max-width: 550px) {
+  .library { --station: clamp(76px, 24vw, 104px) }
+}
+main:not(:has([data-flight-active]:not(.no-flight))) [data-flight-layer],
+.library:is(:not([data-flight-active]), .no-flight) [data-flight-toggle] { display: none }
+@media (prefers-reduced-motion: reduce) {
+  main [data-flight-layer], .library [data-flight-toggle] { display: none }
+}
+
+/* The model sits behind the list. Use the original gallery columns and spacing. */
+[data-flight-layer] > canvas { position: absolute; inset: 0 auto auto 0; width: 100% }
+[data-flight-canvas] { height: 100% }
+[data-flight-layer] {
+  display: block; position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: -1;
+}
+body:has([data-flight-canvas]) { isolation: isolate }
+.library-status { display: flex; align-items: center; gap: 1.3rem; margin-left: auto }
+[data-flight-toggle] { display: inline-flex; align-items: center; gap: .5rem; color: var(--soft); font-size: .85rem; min-height: 42px }
+[data-flight-toggle]::before { content: ""; width: 3px; height: 10px; border-inline: 2px solid }
+[data-flight-toggle][data-paused]::before { width: 0; height: 0; border: 5px solid transparent; border-left: 8px solid currentColor; border-right: none }
+[data-flight-toggle]:hover { color: var(--accent) }
+.library .card-copy { background: rgb(250 249 245 / .78) }
+@media (min-width: 921px) {
+  .library .card-copy { background: linear-gradient(rgb(250 249 245 / .36), rgb(250 249 245 / .82) 70%) }
+}
+@media (max-width: 1050px) {
+  .library .project-controls { gap: 0 1rem }
+  .library .filters button { font-size: .88rem; min-height: 38px }
+  .library-status { gap: .9rem }
+}
+@media (max-width: 740px) {
+  .library { padding-top: 1.4rem }
+  .library h1 { font-size: 2.75rem }
+  .library-head { gap: .75rem; align-items: center }
+  .library .search { width: min(46%, 16rem) }
+  .library .search input { font-size: 1rem }
+  .library .filters { gap: 0 1rem }
+  .library .project-controls { margin-block: 1rem 1.4rem; padding-block: .35rem 0 }
+  .library-status { justify-content: space-between; width: 100%; margin: 0 }
+  .library .card-copy h2 { font-size: clamp(1.07rem,4.4vw,1.34rem) }
+  .library .metadata { font-size: .68rem }
+  .library .card-copy { padding-top: .65rem }
+
+}
+@media (max-width: 500px) {
+  .library .search { width: 100% }
+  .library .filters button { min-height: 36px; font-size: .84rem }
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  /* Reserve the visible height of the 76 mm nose at the divider. */
+  .library[data-flight-active]:not(.no-flight):has(.project-item:not([hidden])) .project-controls {
+    margin-bottom: clamp(3.5rem, 13vw, 22svh);
+  }
+  .library[data-flight-active]:not(.no-flight):has(.project-item:not([hidden])) { min-height: calc(100svh - 82px) }
+}

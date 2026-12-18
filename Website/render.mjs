@@ -20,7 +20,7 @@ const arrow = '<span aria-hidden="true">↗</span>';
 const next = '<span aria-hidden="true">→</span>';
 let profile, settings, byline;
 export function configure(data) {
-  for (const name of ['site.css','site.js','rubiks-viewer.js','three.min.js','cad-icon.png']) {
+  for (const name of ['site.css','site.js','cansat.js','rubiks-viewer.js','three.min.js','cad-icon.png']) {
     const file = readFileSync(new URL('./Assets/' + name, import.meta.url));
     versions[name] = createHash('sha256').update(file).digest('hex').slice(0,12);
   }
@@ -88,6 +88,8 @@ function layout({root, title, description, markup, canonical, shareImage, active
   <script src="${root}assets/site.js?v=${versions['site.js']}" defer></script>
   ${markup.includes('<rubiks-viewer') ? `<script src="${root}assets/three.min.js?v=${versions['three.min.js']}" defer></script>
   <script src="${root}assets/rubiks-viewer.js?v=${versions['rubiks-viewer.js']}" defer></script>` : ''}
+  ${markup.includes('data-flight-canvas') ? `<template data-flight-scripts><script src="${root}assets/three.min.js?v=${versions['three.min.js']}" defer></script>
+  <script src="${root}assets/cansat.js?v=${versions['cansat.js']}" defer fetchpriority="low"></script></template>` : ''}
 </head><body>
   ${nav(root, active)}
   <main id="main" tabindex="-1">${markup}</main>
@@ -159,7 +161,8 @@ export function homepage(featured, specimenProject, options) {
 export function projectIndex(projects, options) {
   const root = '../';
   const choices = Object.entries(categories).filter(([key]) => projects.some(project => project.category === key));
-  const markup = `<section class="shell library">
+  const markup = `<div data-flight-layer aria-hidden="true"><canvas data-flight-canvas></canvas></div>
+  <section class="shell library">
     <div class="library-head"><h1>Projects</h1>
       <label class="search" hidden><span class="sr-only">Search projects</span><input type="search" placeholder="Search projects or tools" autocomplete="off"></label>
     </div>
@@ -168,9 +171,36 @@ export function projectIndex(projects, options) {
         <button type="button" aria-pressed="true" data-filter="all">All</button>
         ${choices.map(([key, value]) => `<button type="button" aria-pressed="false" data-filter="${key}">${escapeHtml(value)}</button>`).join('')}
       </div>
-      <p class="count" data-project-count role="status"></p>
+      <div class="library-status">
+        <button type="button" data-flight-toggle hidden>Pause motion</button>
+        <p class="count" data-project-count role="status"></p>
+      </div>
     </div>
     <ul class="grid" data-project-list role="list">${projects.map(project => card(project,root)).join('')}</ul>
+    <svg class="telemetry" viewBox="0 0 240 172" aria-hidden="true" focusable="false" fill="none" stroke="#373833" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Canopy, uprights and folding table -->
+      <path fill="#e1e0d9" d="M7 172V66h5v106m151 0V66h5v106"/>
+      <path fill="#faf9f5" d="M4 50Q47 34 84 4q3-3 6 0 37 30 81 46v20H4Z"/>
+      <path fill="#edece6" stroke="none" d="M5 51h165v18H5Z"/>
+      <path stroke="#b6b6ac" stroke-width="1" d="M12 51h45m60 0h47"/>
+      <path fill="#b88b62" d="M43 172v-32h5v32m80 0v-32h5v32M54 143v20h4v-20m60 0v20h4v-20"/>
+      <path fill="#e0bd96" d="m37 138 13-13h76l13 13v5H37Z"/>
+      <path d="M37 138h102"/>
+      <!-- Laptop and radio -->
+      <rect x="56" y="100" width="36" height="25" rx="2" fill="#484b4c"/>
+      <path fill="#586a74" d="M59 103h30v19H59Z"/>
+      <path stroke="#9dacb3" d="m61 111 6-6m-6 11 11-11"/>
+      <path fill="#606064" d="M56 125h36l6 9H50Z"/>
+      <path d="M60 128h28m-20 3h12"/>
+      <path fill="#42748c" d="M104 133v-18l5-5h9l5 5v18Z"/>
+      <path stroke="#bfd9de" d="M108 124h10m-10 4h6m-2-16v5"/>
+      <circle cx="118" cy="119" r="1.75" fill="#ffd17e" stroke="none"/>
+      <!-- Coax and helical antenna -->
+      <path d="M123 119c35 0 25 44 84 44"/>
+      <path fill="#55575a" d="M197 172v-5h9v-11h5V45a2.5 2.5 0 0 1 5 0v111h5v11h9v5Z"/>
+      <path d="M206 167h15m-11-11h7m-2-108q16 3-1 7t0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8 0 8"/>
+      <path d="M208 36q6-5 12 0m-17-5q11-10 22 0m-27-5q16-15 32 0"/>
+    </svg>
     <div class="empty-state" data-empty-state hidden><p>No projects match your search.</p><button type="button" data-reset>Show all projects</button></div>
   </section>`;
   return layout({root, title: 'Projects', active: 'page', description: 'Explore engineering, manufacturing, architecture and CAD studies by ' + byline + '.', markup, ...options});
