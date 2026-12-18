@@ -1,3 +1,7 @@
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+
+const versions = {};
 export const categories = {
   'product-manufacturing': 'Product design',
   'robotics-mechanisms': 'Mechanisms',
@@ -16,6 +20,10 @@ const arrow = '<span aria-hidden="true">↗</span>';
 const next = '<span aria-hidden="true">→</span>';
 let profile, settings, byline;
 export function configure(data) {
+  for (const name of ['site.css','site.js','rubiks-viewer.js','three.min.js','cad-icon.png']) {
+    const file = readFileSync(new URL('./Assets/' + name, import.meta.url));
+    versions[name] = createHash('sha256').update(file).digest('hex').slice(0,12);
+  }
   profile=data.profile;
   settings=data.settings;
   byline=profile.name;
@@ -42,7 +50,7 @@ function image(project, root, path, alt, eager = false) {
 function nav(root, active) {
   return `<a class="skip-link" href="#main">Skip to content</a>
   <header class="shell masthead">
-    <a class="brand" href="${root}index.html"><img src="${root}assets/icon.svg" alt="">${escapeHtml(byline)}</a>
+    <a class="brand" href="${root}index.html"><img src="${root}assets/cad-icon.png?v=${versions['cad-icon.png']}" alt="">${escapeHtml(byline)}</a>
     <nav aria-label="Main">
       <a ${active ? `aria-current="${active}"` : ''} href="${root}projects/index.html">Projects</a>
       <a href="${root}index.html#about">About</a>
@@ -75,11 +83,11 @@ function layout({root, title, description, markup, canonical, shareImage, active
   <meta property="og:description" content="${escapeHtml(description)}">
   ${canonical ? `<link rel="canonical" href="${escapeHtml(canonical)}"><meta property="og:url" content="${escapeHtml(canonical)}">` : ''}
   ${shareImage ? `<meta property="og:image" content="${escapeHtml(shareImage)}">` : ''}
-  <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${root}assets/site.css">
-  <script src="${root}assets/site.js" defer></script>
-  ${markup.includes('<rubiks-viewer') ? `<script src="${root}assets/three.min.js" defer></script>
-  <script src="${root}assets/rubiks-viewer.js" defer></script>` : ''}
+  <link rel="icon" href="${root}assets/cad-icon.png?v=${versions['cad-icon.png']}" type="image/png">
+  <link rel="stylesheet" href="${root}assets/site.css?v=${versions['site.css']}">
+  <script src="${root}assets/site.js?v=${versions['site.js']}" defer></script>
+  ${markup.includes('<rubiks-viewer') ? `<script src="${root}assets/three.min.js?v=${versions['three.min.js']}" defer></script>
+  <script src="${root}assets/rubiks-viewer.js?v=${versions['rubiks-viewer.js']}" defer></script>` : ''}
 </head><body>
   ${nav(root, active)}
   <main id="main" tabindex="-1">${markup}</main>
@@ -110,7 +118,7 @@ function specimen(project,root='./') {
   if (!project) return '';
   return `<figure class="specimen">
     <div class="drawing">
-      ${image(project,root,project.cover,project.alt,true)}
+      <noscript>${image(project,root,project.cover,project.alt,true)}</noscript>
       <rubiks-viewer></rubiks-viewer>
     </div>
     <figcaption>
@@ -130,7 +138,7 @@ export function homepage(featured, specimenProject, options) {
       <p class="kicker">${escapeHtml(settings.discipline)}</p>
       <h1>${escapeHtml(settings.brand)}</h1>
       <p class="lead">${lines(settings.lead)}</p>
-      <a class="action" href="projects/index.html">Explore projects ${next}</a>
+      <a class="action" href="${featured.length ? '#selected' : 'projects/index.html'}">Explore projects ${featured.length ? '<span class="scroll-cue" aria-hidden="true">↓</span>' : next}</a>
     </div>
     ${specimen(specimenProject)}
   </section>

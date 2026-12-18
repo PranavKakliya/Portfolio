@@ -11,7 +11,7 @@ for(const path of await readdir(site,{recursive:true})){
  if(process.env.PORTFOLIO_URL && (text.includes('noindex') || !text.includes('rel="canonical"')))throw Error(path+' has missing search metadata');
  for(const [,href] of text.matchAll(/(?:href|src)="([^"]+)"/g)){
    if(/^(https:|tel:|mailto:|#)/.test(href))continue;
-   await access(resolve(dirname(file),decodeURIComponent(href.split('#')[0])));
+   await access(resolve(dirname(file),decodeURIComponent(href.split(/[?#]/)[0])));
    n++;
  }
 }

@@ -35,10 +35,10 @@ button { cursor: pointer }
 .specimen figcaption, .views, .filters, .viewer-tools { display: flex; align-items: center; justify-content: space-between }
 .masthead { min-height: 82px; border-bottom: 1px solid var(--line) }
 .brand { gap: .68rem; font-size: 1.24rem; font-weight: 680; letter-spacing: -.025em }
-.brand img { width: 36px; flex: none }
+.brand img { width: 64px; height: auto; flex: none }
 nav { gap: clamp(1rem,3.3vw,3rem) }
 nav a, .section-head a, .back { font-weight: 550; font-size: .965rem; padding-block: .8rem }
-.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4vw; padding-block: 0 .5rem }
+.hero { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4vw; padding-block: 0 .5rem }
 .kicker, .metadata, .count, dt, .credentials h3, .views, figcaption, .foot h2, .report small {
   font: 400 .78rem/1.5 var(--mono); letter-spacing: .01em; color: var(--soft);
 }
@@ -56,45 +56,49 @@ nav a, .section-head a, .back { font-weight: 550; font-size: .965rem; padding-bl
   display: grid; place-items: center; position: relative; isolation: isolate;
   height: clamp(285px,26vw,410px);
 }
-/* Only the transparent margin of the square canvas extends outside the page. */
+/* Keep the oversized canvas from widening the page. */
 body:has(.hero) { overflow-x: clip }
+html:has(.hero) { overflow-x: hidden }
 /* The canvas spans the text and model columns. Only the controls use the drawing box. */
 .hero .intro, .hero .specimen figcaption, .hero + .selected, .masthead:has(+ main .hero) { position: relative; z-index: 1 }
 .hero .specimen { align-self: start }
-.hero .drawing:has([ready]) { margin-bottom: 90px }
+.hero .drawing { margin-bottom: 90px }
 .hero rubiks-viewer { --section-space: 40px }
 @media (min-width: 721px) {
   .hero {
     --header-height: 82px;
     /* One rotation spans 84% of the square horizontally and 86% vertically. */
-    /* Show the start of the next heading without clipping the rotating model. */
+    /* Overscan the viewport vertically while keeping the rotating sides in frame. */
     --peek: clamp(44px, 6svh, 56px);
-    --cube-side: min(69vw, 1035px, max(440px, (100svh - var(--peek) - 20px) / .87));
-    --hero-height: calc(.87 * var(--cube-side) + 18px - var(--header-height));
-    --controls-start: max(225px, var(--hero-height) - 141px);
+    --cube-side: min(84vw, 146svh);
+    --hero-height: calc(100svh - var(--peek) - var(--header-height));
+    /* Move the controls with the model on narrower desktops to keep the right corner visible. */
+    --inset: max(0px, .43 * var(--cube-side) - 48vw + min(22.5vw, 337.5px));
+    --controls-start: max(225px, var(--hero-height) - 145px);
   }
-  .hero:has(rubiks-viewer[ready]:not([fit])) { min-height: var(--hero-height) }
+  .hero:has(rubiks-viewer) { min-height: var(--hero-height) }
+  .hero .specimen { transform: translateX(calc(-1 * var(--inset))) }
   .hero .intro { padding-block: min(2rem, 3vh) min(5.5rem, 8vh) }
   .hero .drawing { height: var(--controls-start) }
   .hero rubiks-viewer {
-    /* Align the leftmost rotating edge with the final two letters of the heading. */
-    --stage-x: calc(.417 * var(--cube-side) - min(13.55vw, 203.25px) - 2vw);
-    --stage-y: calc(10px - var(--header-height) - .10 * var(--cube-side));
+    --stage-x: 50%;
+    --stage-y: calc(46svh - var(--header-height) - .50 * var(--cube-side));
     --stage-size: var(--cube-side);
-    --nav-edge: calc(var(--header-height) + .10 * var(--cube-side) - 10px);
+    --nav-edge: calc(-1 * var(--stage-y));
     --controls-edge: calc(var(--nav-edge) + var(--controls-start));
-    --copy-edge: calc(8.3% + min(11.5vw, 172px));
+    --copy-edge: calc(50% - min(30.5vw, 457.5px) + var(--inset));
     --stage-mask:
-      linear-gradient(to right, rgb(0 0 0 / .16) 9%, rgb(0 0 0 / .21) var(--copy-edge), #000 calc(var(--copy-edge) + 13%)),
+      linear-gradient(to right, rgb(0 0 0 / .30) var(--copy-edge), #000 calc(var(--copy-edge) + 8vw)),
       linear-gradient(to bottom, rgb(0 0 0 / .32) var(--nav-edge), #000 calc(var(--nav-edge) + 60px),
-        #000 calc(var(--controls-edge) - 80px), rgb(0 0 0 / .21) calc(var(--controls-edge) + 12px));
+        #000 calc(var(--controls-edge) - 80px), rgb(0 0 0 / .21) calc(var(--controls-edge) + 12px),
+        rgb(0 0 0 / .21) calc(var(--nav-edge) + var(--hero-height)), transparent calc(var(--nav-edge) + var(--hero-height) + var(--peek)));
   }
 }
 .drawing img { mix-blend-mode: multiply; position: absolute; width: 93%; height: 95%; object-fit: contain }
 rubiks-viewer { display: block; position: absolute; inset: 0; visibility: hidden }
 rubiks-viewer[ready] { visibility: visible }
 .specimen:has([ready]) :is(.drawing img,.views), .specimen:not(:has([ready])) .drag-hint { display: none }
-.drawing:has([ready]) { margin-bottom: 50px }
+.drawing:where(:has([ready])) { margin-bottom: 50px }
 .drag-hint { display: inline-flex; gap: .5rem; align-items: center }
 .drag-hint::before { content: '↔'; font: 1.2rem DM, sans-serif }
 .specimen figcaption { margin-top: .35rem; gap: .5rem; flex-wrap: wrap }
@@ -223,22 +227,22 @@ body:has(dialog[open]) { overflow: hidden }
 }
 @media (max-width: 720px) {
   .masthead { min-height: 66px }
-  .brand { font-size: 1rem; gap: .4rem }
-  .brand img { width: 28px }
-  nav { gap: .9rem }
-  nav a, .section-head a { font-size: .88rem }
+  .brand { font-size: clamp(.77rem, 3.5vw, 1rem); gap: .35rem; white-space: nowrap }
+  .brand img { width: 38px }
+  nav { gap: clamp(.5rem, 2.6vw, .9rem) }
+  nav a, .section-head a { font-size: clamp(.75rem, 3.3vw, .88rem) }
   .hero, .opening, .chapter, .chapter:not(:has(.plates)) .chapter-text, .about { display: block }
   .intro h1 { font-size: clamp(2.5rem,12vw,5.5rem) }
   .intro .lead { max-width: 45ch }
   main:has(> .hero) { overflow-x: clip }
   .hero { padding-block: clamp(1.15rem, 3.2svh, 2.8rem) .5rem }
-  .hero:has(rubiks-viewer[ready]):has(+ .selected) {
+  .hero:has(rubiks-viewer):has(+ .selected) {
     display: flex; flex-direction: column; align-items: stretch; justify-content: center;
     min-height: calc(100svh - 110px); gap: 0;
   }
   .hero .specimen { align-self: stretch }
   .hero rubiks-viewer { --section-space: 31px }
-  .hero .drawing:has([ready]) { margin-bottom: 81px }
+  .hero .drawing { margin-bottom: 81px }
   .hero .model-name { padding-block: .35rem }
   /* Place the top of the cube under the last lines of copy. Fade only the
      text overlap, leaving the cutaway and the right side in full contrast. */
@@ -254,8 +258,7 @@ body:has(dialog[open]) { overflow: hidden }
   }
   .action { margin-top: 1rem }
   .drawing { height: clamp(214px,59vw,335px); margin-top: 1.9rem }
-  .hero .drawing { height: 100cqw; margin-top: 1rem }
-  .hero .drawing:has([ready]) { height: calc(var(--stage-size) - var(--overlap) - 3cqw); margin-top: 0 }
+  .hero .drawing { height: calc(var(--stage-size) - var(--overlap) - 3cqw); margin-top: 0 }
   .specimen figcaption, .views { font-size: .7rem }
   .section-head { padding-block: 1rem }
   .section-head h2 { font-size: 1.85rem }
@@ -284,9 +287,9 @@ body:has(dialog[open]) { overflow: hidden }
   .search { width: 100% }
 }
 @media (max-width: 380px) {
-  .brand img { width: 24px }
+  .brand img { width: 30px }
   .masthead { flex-wrap: wrap; gap: .25rem }
-  .masthead nav a { font-size: .8rem }
+  .masthead nav a { font-size: .75rem }
   nav { gap: .7rem }
   .kicker { font-size: .72rem }
   .hero .lead { font-size: 1.07rem }
@@ -294,20 +297,21 @@ body:has(dialog[open]) { overflow: hidden }
   .specimen figcaption { gap: 0 }
 }
 @media (max-width: 350px) {
-  .masthead .brand { font-size: .9rem; gap: .3rem }
-  .masthead nav { gap: .55rem }
-  .masthead nav a { font-size: .76rem }
+  .masthead .brand { font-size: .72rem; gap: .25rem }
+  .masthead nav { gap: .45rem }
+  .masthead nav a { font-size: .7rem }
 }
 
 /* Leave the next section in sight on compact phones without hiding any copy. */
 @media (max-width: 550px) and (max-height: 790px) {
   .masthead:has(+ main .hero) { min-height: 56px }
   .hero { padding-block: .55rem .25rem }
-  .hero:has(rubiks-viewer[ready]):has(+ .selected) { min-height: calc(100svh - 98px) }
+  .hero:has(rubiks-viewer):has(+ .selected) { min-height: calc(100svh - 98px) }
+  .hero .kicker { font-size: clamp(.61rem, 3vw, .72rem) }
   .hero .lead { font-size: 1rem; line-height: 1.32 }
   .hero .action { margin-top: .35rem; padding-block: .2rem }
   .hero .drawing { --stage-size: min(125cqw, 57.75svh); --overlap: min(54cqw, 25svh); --copy-end: calc(var(--overlap) - 3rem) }
-  .hero .drawing:has([ready]) { margin-bottom: 73px }
+  .hero .drawing { margin-bottom: 73px }
   .hero rubiks-viewer { --section-space: 23px }
   .selected .section-head { padding-top: .45rem }
   .selected .section-head a { padding-block: .45rem }

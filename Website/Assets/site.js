@@ -1,3 +1,14 @@
+const scrollCue = document.querySelector('.scroll-cue');
+if (scrollCue) {
+  const dismiss = () => {
+    if (window.scrollY <= 0) return;
+    scrollCue.classList.add('dismissed');
+    window.removeEventListener('scroll', dismiss);
+  };
+  window.addEventListener('scroll', dismiss, {passive:true});
+  dismiss();
+}
+
 const controls = document.querySelector('[data-project-controls]');
 
 if (controls) {
@@ -42,9 +53,20 @@ if (controls) {
 
 const views = document.querySelector('.views');
 if (views) {
-  const drawing = document.querySelector('.drawing img');
+  const viewer = document.querySelector('rubiks-viewer');
   const buttons = views.querySelectorAll('button');
-  views.hidden = false;
+  const drawing = new Image();
+  function fallback() {
+    if (drawing.isConnected) return;
+    drawing.src = buttons[0].dataset.view;
+    drawing.alt = buttons[0].dataset.alt;
+    viewer.before(drawing);
+    views.hidden = false;
+  }
+  viewer.addEventListener('viewer-error', fallback);
+  window.addEventListener('load', () => {
+    if (!customElements.get('rubiks-viewer')) fallback();
+  }, {once: true});
   for (const button of buttons) {
     button.addEventListener('click', () => {
       drawing.src = button.dataset.view;
