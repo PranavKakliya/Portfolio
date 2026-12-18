@@ -1,12 +1,12 @@
 {
   "title": "Inverted Spear of Heaven",
-  "summary": "I modeled a Halloween costume prop in SolidWorks using artwork from Jujutsu Kaisen as a reference.",
+  "summary": "Halloween costume prop using SolidWorks from the anime Jujutsu Kaisen. Why buy it when I'm a mechanical engineer? 🤓 ",
   "category": "cad-studies",
   "role": "Costume concept, CAD modeling and prototyping",
   "tools": "SolidWorks | Finite element analysis | CAM | 3D printing",
-  "cover": "images/assembly.png",
-  "alt": "Finished SolidWorks assembly of the Inverted Spear of Heaven costume prop",
-  "caption": "Final costume prop assembly",
+  "cover": "images/media-2f8957e381f90054eac7.png",
+  "alt": "CAD screenshot",
+  "caption": "",
   "status": "public",
   "sections": [
     {
@@ -14,7 +14,7 @@
       "text": "",
       "pictures": [
         {
-          "alt": "SolidWorks drawing sheet for the costume prop",
+          "alt": "SolidWorks drawing blade",
           "path": "images/drawing.png",
           "caption": "Drawing preview from the SolidWorks file"
         }
@@ -27,11 +27,6 @@
         {
           "alt": "Manga reference for the costume prop",
           "path": "images/view-1.png",
-          "caption": ""
-        },
-        {
-          "alt": "Anime color reference for the prop",
-          "path": "images/view-2.png",
           "caption": ""
         }
       ]
